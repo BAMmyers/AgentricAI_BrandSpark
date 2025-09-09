@@ -1,0 +1,5 @@
+{
+  "name": "AgentricAI_BrandSpark",
+  "description": "An AI-powered application to generate a unique brand identity, including a name, an icon, and a custom license agreement. Design an icon from a text prompt, or upload an image to transform it into a graphic.",
+  "requestFramePermissions": []
+}
